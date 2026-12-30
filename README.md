@@ -31,14 +31,7 @@ PixelForge has players in Europe and Asia. Its servers have a fixed capacity, so
 - **GameLift for live games:** players need a steady connection with low delay, so these sessions do not go through the load balancer.
 - **Lambda for short tasks:** checking purchases, saving match results and processing uploads.
 
-<details>
-<summary>Detailed version with AWS icons</summary>
 
-This view from the assignment shows more of the services. The diagram at the top is the corrected one, so follow that one where the two differ, such as how the databases connect.
-
-![Detailed AWS topology](detailed-topology.png)
-
-</details>
 
 ## Migration plan
 
